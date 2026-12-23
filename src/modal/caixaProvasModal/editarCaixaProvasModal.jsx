@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { editarCaixa } from '../../api'
 import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Typography, TextField } from '@mui/material';
-
+import './../modais.css';
 
 function EditarCaixaProvasModal( {isOpen, onClose, caixaId, caixa} ) {
     const [titulo, setTitulo] = useState('')

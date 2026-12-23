@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { editarProvas } from '../../api';
 import { Dialog, DialogActions, DialogContent, DialogTitle, Typography, TextField, Button } from '@mui/material';
+import './../modais.css';
 
 // esse id é levado com o request body pra saber qual prova editar
 function EditarProvasModal({ isOpen, onClose, caixaId, provaId, tipoProva, provaAtual }) {

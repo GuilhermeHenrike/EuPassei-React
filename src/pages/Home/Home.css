@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&display=swap');
+
+.home {
+  --tinta: #1d2b64;
+  --texto: #27304a;
+  --suave: #626b85;
+  --fundo: #e9eefb;
+  --folha: #fff;
+  --linha: #cfd8ee;
+  --aprovado: #13795b;
+  --final: #6d3fc4;
+  --alerta: #c2344d;
+  min-height: 100vh;
+  padding: 1px 0;
+  background: var(--fundo);
+  color: var(--texto);
+}
+.home .MuiTypography-root,
+.home .MuiButton-root,
+.home .MuiChip-root { font-family: 'Atkinson Hyperlegible', sans-serif; }
+
+/* Topo */
+.home .topo {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+  margin-bottom: 32px; padding-bottom: 20px;
+  border-bottom: 3px solid var(--tinta);
+}
+.home .titulo-pagina {
+  margin-right: auto;
+  font: 800 clamp(1.8rem, 5vw, 2.6rem)/1.1 'Bricolage Grotesque', sans-serif;
+  color: var(--tinta);
+}
+
+/* Botões */
+.home .MuiButton-root {
+  text-transform: none; font-weight: 700;
+  border-radius: 8px; box-shadow: none;
+}
+.home .MuiButton-root:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
+.home .MuiButton-contained { background: var(--tinta); color: #fff; padding: 7px 16px; }
+.home .MuiButton-contained:hover { background: #31428c; }
+.home .MuiButton-contained.btn-final { background: var(--final); }
+.home .MuiButton-contained.btn-sair {
+  background: transparent; color: var(--tinta); border: 1px solid var(--tinta);
+}
+.home .MuiButton-text { color: var(--tinta); }
+.home .MuiButton-text.btn-perigo { color: var(--alerta); }
+
+/* Ocupa a tela toda */
+body { margin: 0; display: block; }
+#root {
+  width: 100%; max-width: none; margin: 0; padding: 0;
+  border: 0; text-align: left;
+}
+.home .grade {
+  display: grid; gap: 24px; align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 800px) {
+  .home .grade { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Caixa: a lombada colorida mostra a situação */
+.home .caixa {
+  --cor: var(--alerta);
+  background: var(--folha);
+  border: 1px solid var(--linha);
+  border-left: 12px solid var(--cor);
+  border-radius: 4px 16px 16px 4px;
+  box-shadow: 0 6px 0 var(--linha);
+}
+.home .caixa[data-situacao='Aprovado'] { --cor: var(--aprovado); }
+.home .caixa[data-situacao='Prova Final'] { --cor: var(--final); }
+.home .MuiCardContent-root { padding: 24px; }
+.home .caixa-cabecalho {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  justify-content: space-between; align-items: flex-start;
+}
+.home .caixa-titulo {
+  font: 600 1.5rem/1.2 'Bricolage Grotesque', sans-serif;
+  color: var(--tinta); overflow-wrap: anywhere;
+}
+.home .situacao { margin: 8px 0 4px; }
+.home .situacao strong { color: var(--cor); }
+.home .progresso { display: block; color: var(--suave); font-size: .85rem; }
+.home .aviso {
+  margin-top: 14px; padding: 10px 14px;
+  background: #fff6da; border-radius: 8px; color: #5c4300;
+}
+.home .divisor { margin: 20px 0 16px; border-color: var(--linha); }
+
+/* Provas */
+.home .subtitulo { font-weight: 700; color: var(--tinta); margin-bottom: 8px; }
+.home .acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.home .prova {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  justify-content: space-between; align-items: center;
+  padding: 10px 8px; border-bottom: 1px solid var(--linha);
+}
+.home .prova:last-child { border-bottom: 0; }
+.home .prova:hover { background: #f3f6fd; }
+.home .nota {
+  display: inline-block; margin-left: 10px; padding: 1px 10px;
+  border: 2px solid var(--tinta); border-radius: 999px;
+  font-weight: 700; color: var(--tinta);
+}
+.home .chip-final { margin-left: 8px; height: 20px; background: var(--final); color: #fff; }
+.home .mensagem { padding: 32px; }
+.home .mensagem.erro { color: var(--alerta); }
+
+/* Duas colunas mesmo sem a div .grade no JSX */
+.home .MuiContainer-root {
+  max-width: none;
+  display: grid; column-gap: 24px; row-gap: 24px; align-content: start; align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.home .MuiContainer-root > * { grid-column: 1 / -1; }
+.home .MuiContainer-root > .caixa { grid-column: auto; }
+.home .topo { margin-bottom: 8px; }
+@media (max-width: 800px) {
+  .home .MuiContainer-root { grid-template-columns: minmax(0, 1fr); }
+}

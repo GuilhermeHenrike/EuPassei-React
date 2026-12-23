@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { criarProva } from '../../api'
 import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Typography, TextField } from '@mui/material';
+import './../modais.css';
 
 function CriarProvasModal({isOpen, onClose, caixaId, tipoProva = "NORMAL", podeAdicionar = true}) {
     const [titulo, setTitulo] = useState('')

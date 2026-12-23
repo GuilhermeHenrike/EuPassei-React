@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { criarCaixa } from '../../api'
 import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Typography, TextField } from '@mui/material';
+import './../modais.css';
 
 function CriarCaixaProvasModal({isOpen, onClose}) {
     {/* obrigatorios: */}

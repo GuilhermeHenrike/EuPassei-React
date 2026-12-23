@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&display=swap');
+
+/* Os modais são renderizados fora da .home, por isso este arquivo é global */
+.MuiDialog-root .MuiBackdrop-root { background: rgba(29, 43, 100, .55); }
+
+.MuiDialog-root .MuiDialog-paper {
+  background: #fff;
+  color: #27304a;
+  border-top: 10px solid #1d2b64;
+  border-radius: 16px;
+  box-shadow: 0 6px 0 #cfd8ee;
+  text-align: left;
+}
+
+.MuiDialog-root .MuiTypography-root,
+.MuiDialog-root .MuiButton-root,
+.MuiDialog-root .MuiInputBase-root,
+.MuiDialog-root .MuiFormLabel-root,
+.MuiDialog-root .MuiFormControlLabel-label {
+  font-family: 'Atkinson Hyperlegible', sans-serif;
+}
+
+.MuiDialog-root .MuiDialogTitle-root {
+  margin: 0;
+  padding: 20px 24px 12px;
+  font: 600 1.5rem/1.2 'Bricolage Grotesque', sans-serif;
+  color: #1d2b64;
+}
+.MuiDialog-root .MuiDialogActions-root { padding: 12px 24px 20px; gap: 4px; }
+
+/* Botões */
+.MuiDialog-root .MuiButton-root {
+  text-transform: none;
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: none;
+  padding: 7px 16px;
+}
+.MuiDialog-root .MuiButton-root:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
+.MuiDialog-root .MuiButton-text { color: #1d2b64; }
+.MuiDialog-root .MuiButton-contained { background: #1d2b64; color: #fff; }
+.MuiDialog-root .MuiButton-contained:hover { background: #31428c; }
+.MuiDialog-root .MuiButton-contained.MuiButton-colorError { background: #c2344d; }
+.MuiDialog-root .MuiButton-contained.MuiButton-colorError:hover { background: #a3263d; }
+.MuiDialog-root .MuiButton-root.Mui-disabled { opacity: .5; }
+
+/* Campos dos formulários */
+.MuiDialog-root .MuiOutlinedInput-root { border-radius: 8px; }
+.MuiDialog-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline { border-color: #1d2b64; }
+.MuiDialog-root .MuiFormLabel-root.Mui-focused { color: #1d2b64; }
+
+/* Campos de texto e número */
+.MuiDialog-root .MuiOutlinedInput-root { background: #f3f6fd; }
+.MuiDialog-root .MuiOutlinedInput-root.Mui-focused {
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(29, 43, 100, .14);
+}
+.MuiDialog-root .MuiOutlinedInput-notchedOutline { border: 2px solid #cfd8ee; }
+.MuiDialog-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline { border-color: #8d9bc8; }
+.MuiDialog-root .MuiOutlinedInput-root.Mui-focused:hover .MuiOutlinedInput-notchedOutline { border-color: #1d2b64; }
+.MuiDialog-root .MuiFormLabel-root { color: #626b85; }
+
+/* Checkboxes nativos */
+.MuiDialog-root form > label {
+  display: inline-block;
+  margin: 12px 8px 4px 0;
+  font-family: 'Atkinson Hyperlegible', sans-serif;
+}
+.MuiDialog-root input[type='checkbox'] {
+  width: 20px; height: 20px;
+  margin: 0 24px 0 0;
+  vertical-align: middle;
+  accent-color: #1d2b64;
+  cursor: pointer;
+}
+.MuiDialog-root input[type='checkbox']:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }

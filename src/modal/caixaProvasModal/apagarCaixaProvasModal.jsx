@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { deletarCaixa } from '../../api'
 import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Typography } from '@mui/material';
+import './../modais.css';
 
 function ApagarCaixaProvasModal({ isOpen, onClose, caixaId }) {
     const [mensagem, setMensagem] = useState('')
@@ -31,7 +32,7 @@ function ApagarCaixaProvasModal({ isOpen, onClose, caixaId }) {
                 {mensagem ? (
                     <Typography>{mensagem}</Typography>
                 ) : (
-                    <Typography>Tem certeza que deseja apagar esta prova?</Typography>
+                    <Typography>Tem certeza que deseja apagar esta caixa?</Typography>
                 )}
             </DialogContent>
             <DialogActions>

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { deletarProva } from '../../api'
 import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Typography } from '@mui/material';
+import './../modais.css';
 
 function ApagarProvasModal({ isOpen, onClose, caixaId, provaId }) {
     const [mensagem, setMensagem] = useState('')

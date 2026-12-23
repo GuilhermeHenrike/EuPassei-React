@@ -1,8 +1,9 @@
 import { useState } from 'react'
 import { fazerLogout } from '../../api'
 import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Typography } from '@mui/material';
+import './../modais.css';
 
-                                            // onLogoutSucesso nasce aqui como mensageiro
+// onLogoutSucesso nasce aqui como mensageiro
 function FazerLogoutModal({ isOpen, onClose, onLogoutSucesso }) {
     const [mensagem, setMensagem] = useState('')
 
